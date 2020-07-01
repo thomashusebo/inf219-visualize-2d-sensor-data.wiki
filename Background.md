@@ -15,4 +15,4 @@ The software must consist of the following main parts:
 -	Produce an interactive visualization of measurements as they are being produced.
 -	Store measurement for later inspection and analysis.
 
-There are numerous additional extensions possible for this software, and this may change over time. The list above describes the functionality that is core to this project and needs to be working properly. See also the [[Conceptual Overview]] and [[Project Goals]].
+There are numerous additional extensions possible for this software, and this may change over time. The list above describes the functionality that is core to this project and needs to be working properly.
