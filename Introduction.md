@@ -1,4 +1,4 @@
-1. 1. 1. # The project goal
+# The project goal
 I need to find a solution that allows scientists, students, and public to interact with live data produced by a new instrument being built at UiB. The solution should run on windows 10 and function with touch screens and standard monitor with keyboard and mouse as input. New measurements will be registered at most once per second containing 91 individual measurements in a 7*13 grid pattern, where each project may last for days. In the long run it should be possible to compare different projects to each other, with the idea to also extend the solution to provide the live data available for interaction online.
 
 # Challenges
