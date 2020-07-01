@@ -5,6 +5,7 @@ I need to find a solution that allows scientists, students, and public to intera
 There are multiple challenges connected to the task at hand:
 1. **Ensure that the data cannot be corrupted by public interaction.** Anyone should be able to interact with the visualization so they should not be able to make any changes to the existing data. However, it is to be preferred if the scientist may be able to do certain adjustments. The solution should be able to have multiple end-users with different clearance at the same time. 
 2. **Keep different end-users in mind**. The solution will be availble to the scientists working on the instrument, students taking courses related to the instrument, and the public in general.
+3. **Touch functionality.** It was specifically requested that the software should support touch functionality 
 3. **Storage and memory concerns.** When comparing multiple projects covering several days in an interactive environment, we run the risk of putting excessive amounts of data into memory. 
 4. **Communicating with the instrument.** During the project, the instrument did not exist and was beeind developed alongside the software. At the end of the project the instrument is still being developed.
 5. **Visualization and interaction design.** Find a way that conveys the evolution of the data and allows the user to explore the data. Avoid over-complicating the software to prevent user from getting overwhelmed with information.
