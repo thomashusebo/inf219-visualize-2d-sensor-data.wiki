@@ -4,4 +4,4 @@
     - [[Design and implementation]]
     - [[Results]]
     - [[Discussion]]
-    - [[Conclusion]]
+    - [[Conclusion and future work]]
