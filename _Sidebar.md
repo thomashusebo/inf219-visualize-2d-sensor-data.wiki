@@ -1,0 +1,5 @@
+[[Bachelor]]
+- [[Visualization]]
+- [[Data Management]]
+    - [[Database]]
+    - [[Data Collection]]
