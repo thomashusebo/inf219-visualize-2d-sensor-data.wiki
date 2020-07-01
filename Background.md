@@ -1,4 +1,3 @@
-
 # Context
 An ongoing collaborative project between Department of Physics and Technology, Department of Earth Science, and Department of Mathematics at UiB are currently (2020) working on creating the second iteration of a fluid-flow-rig. The fluid-flow-rig is a physical tank used to study fluid flow and convection patterns, mainly focusing on CO2 storage in geological reservoirs. Watch [this video](https://vimeo.com/365478057) to see Jan Martin Nordbotten explain a CO2-experiment in the first iteration of the fluid-flow-rig.
 
