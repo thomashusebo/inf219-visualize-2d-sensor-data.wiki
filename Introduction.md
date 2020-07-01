@@ -13,4 +13,8 @@ There are multiple challenges connected to the task at hand:
 1. **Choosing technologies and framework.** This project had no preset preferences or guidelines, thus I may choose whichever programming language and frameworks I find suitable.
 1. **Keep it open source and free.**
 
+---
+
 Continue to [[Background]]
+
+---
