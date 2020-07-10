@@ -3,5 +3,3 @@
     - [[Background]]
     - [[Design and implementation]]
     - [[Results]]
-    - [[Discussion]]
-    - [[Conclusion and future work]]
