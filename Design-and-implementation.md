@@ -16,7 +16,7 @@ All students at UiB learn python as introductory programming language. Python is
 The chosen open source framework is [Plotly Dash](https://plotly.com/dash/). Dash is a popular framework for developing machine learning and data science web applications. It uses python, but is written on top of [Flask](https://flask.palletsprojects.com/en/1.1.x/), [React.js](https://reactjs.org/), and [Plotly.js](https://plotly.com/javascript/). The latter which again uses both [D3.js](https://d3js.org/) and [WebGL](https://www.khronos.org/webgl/) for graphic rendering. This gives the creator and arsenal of powerful tools available, all through Python.
 
 ### Security and different end-users
-The main purpose of the software is to visualize and explore the data. Primarily the customer wants to rely on trust, having the assumption that none tries to sabotage the experiment. Yet a low-level fallback mechanism to prevent unintentional changes to the project. 
+The main purpose of the software is to visualize and explore the data. Primarily the customer wants to rely on trust, having the assumption that none tries to sabotage the experiment. Yet a low-level fallback mechanism to prevent unintentional changes to the project is desired. 
 
 The main action taken to prevent detrimental outcomes to a project, is to not allow any destructive behavior. 
 - Any user interaction goes through a browser to a server. This server may not delete anything from the database. 
