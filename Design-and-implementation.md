@@ -28,6 +28,8 @@ Only "Active Users" may add anything new to the project. "Passive Users" may onl
 
 To separate these two groups, each project will be assigned a project password upon creation. In order to make changes to the state of the project, this password must be entered. Anyone with this password may add log-entries and tweak parameters, but never delete anything. Thus preventing unintentional changes to the project. 
 
+Will use [bcrypt](https://pypi.org/project/bcrypt/) to hash passwords. 
+
 ## Interaction and Visualization
 ...
 ...
