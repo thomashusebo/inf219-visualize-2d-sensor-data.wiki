@@ -5,7 +5,3 @@
 ### [[Design and implementation]]
 
 ### [[Results]]
-
-### [[Discussion]]
-
-### [[Conclusion]]
