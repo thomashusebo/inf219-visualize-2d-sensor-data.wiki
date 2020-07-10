@@ -16,9 +16,17 @@ All students at UiB learn python as introductory programming language. Python is
 The chosen open source framework is [Plotly Dash](https://plotly.com/dash/). Dash is a popular framework for developing machine learning and data science web applications. It uses python, but is written on top of [Flask](https://flask.palletsprojects.com/en/1.1.x/), [React.js](https://reactjs.org/), and [Plotly.js](https://plotly.com/javascript/). The latter which again uses both [D3.js](https://d3js.org/) and [WebGL](https://www.khronos.org/webgl/) for graphic rendering. This gives the creator and arsenal of powerful tools available, all through Python.
 
 ### Security and different end-users
-...
-...
-...
+The main purpose of the software is to visualize and explore the data. Primarily the customer wants to rely on trust, having the assumption that none tries to sabotage the experiment. Yet a low-level fallback mechanism to prevent unintentional changes to the project. 
+
+The main action taken to prevent detrimental outcomes to a project, is to not allow any destructive behavior. 
+- Any user interaction goes through a browser to a server. This server may not delete anything from the database. 
+- Data collection will be done by a parallel process, unavailable to the end-user.
+
+However, some end-users should be able to add log-entries, shutdown the software, and maybe change certain parameters. The different end-users are scientist, the student, and the layman. For security purposes I group them into two groups. The first group are those who may have access to make changes to a specific project, most likely a combination of scientists and students. The second group are those who may not alter any states of the project. I will refer to the first group as "Active Users", and the second group as "Passive Users". 
+
+Only "Active Users" may add anything new to the project. "Passive Users" may only interact with the available data.
+
+To separate these two groups, each project will be assigned a project password upon creation. In order to make changes to the state of the project, this password must be entered. Anyone with this password may add log-entries and tweak parameters, but never delete anything. Thus preventing unintentional changes to the project. 
 
 ## Interaction and Visualization
 ...
