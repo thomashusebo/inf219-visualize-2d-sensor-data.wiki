@@ -6,7 +6,7 @@ Return to [[Background]]
 
 ## Choosing frameworks
 ### Storage
-Measurement files are provided by the instrument by putting files into a directory. FludFlower should collect these files and stores them before using them in the software. We need to store multiple projects and access to i.e. temporal variation of specific pixel. The open source solution to this became [SQLite](https://www.sqlite.org/index.html). A small, fast open source database engine likely to be the [most used database engine in the world](https://www.sqlite.org/mostdeployed.html). 
+Measurement files are provided by the instrument by putting files into a directory. FluidFlower should collect these files and stores them before using them in the software. We need to store multiple projects and access to i.e. temporal variation of specific pixel. The open source solution to this became [SQLite](https://www.sqlite.org/index.html). A small, fast open source database engine likely to be the [most used database engine in the world](https://www.sqlite.org/mostdeployed.html). 
 
 ### Visualization
 The customer wanted **touch functionality** and the option to **later bring the solution online**. Thus a browser based solution seems sensible. Another important aspect is the **multiple end-users**. The **public** should be able to explore the data without corrupting it. **Scientists** should be able to add log entries adjust project settings. And **students** should able to test their ideas in the software in the future. 
