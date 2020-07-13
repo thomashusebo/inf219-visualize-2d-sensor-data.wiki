@@ -28,6 +28,8 @@ The software must consist of the following main parts:
 
 There are numerous additional extensions possible for this software, and this may change over time. The list above describes the functionality that is core to this project and needs to be working properly.
 
+![ConceptualOverview](https://user-images.githubusercontent.com/45336748/87359643-806b2e80-c568-11ea-94d9-8e8da3e24d36.PNG)
+
 ---
 
 Continue to [[Design and implementation]]
