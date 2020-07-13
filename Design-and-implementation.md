@@ -52,14 +52,10 @@ with zooming along time domain allows the user to explore the time axis fairly e
 4. **Identify comparative design.**
     1. Comparing pixels in space is trivial to achieve with juxtaposition and color.
     1. For comparing pixels in time I will use superposition in a line chart to compare the evolution of a subset of pixels.
-    1. For comparing images in time, the user will select a baseline image for which other images are compared to. And by using explicit encoding to calculate the differences, display this as a new image.
+    1. For comparing images in time, the user will select a baseline image for which other images are compared to. And by using explicit encoding to calculate the differences, display the differences as a new image.
 
-#### Colors
-...
-...
-...
-
-#### Modes of visualization
+#### Monitor versus Exploration Mode
+The data will be fed continuously in real-time as a project progresses. In monitor mode the plots are updated to show the latest measurements and the user has no control over the time domain when interacting with the data. Exploration mode grants the user freedom to explore the data in time domain and plots are updated when explicitly told to. 
 
 ## Software Flow
 ![SoftwareFlow](https://user-images.githubusercontent.com/45336748/87153028-0e1ff300-c2b7-11ea-8582-d544c75d4109.PNG)
