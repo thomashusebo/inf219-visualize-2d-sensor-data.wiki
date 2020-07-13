@@ -21,14 +21,26 @@ The fluid-flow-rig is a tank with a sensor net. The sensor net is 140cm high, 26
 ![Big Tank](https://user-images.githubusercontent.com/45336748/87149442-8505bd80-c2b0-11ea-95f1-18fc9a3a3376.PNG)
 
 # About the INF219-project 
-The software must consist of the following main parts:
--	Read measurement-files placed in a directory by the instrument-unit
--	Produce an interactive visualization of measurements as they are being produced.
--	Store measurement for later inspection and analysis.
-
-There are numerous additional extensions possible for this software, and this may change over time. The list above describes the functionality that is core to this project and needs to be working properly.
 
 ![ConceptualOverview](https://user-images.githubusercontent.com/45336748/87359643-806b2e80-c568-11ea-94d9-8e8da3e24d36.PNG)
+
+From the picture above, the green boxes marks the main conceptual ideas of the software. It should read measurement-files placed in a directory by the instrument-unit, store this information for later inspection and produce an interactive visualization of measurements as they are being produced.
+
+**Wanted features:**
+* Read measurements files
+* Store data
+* Visualize results
+* Open source
+* Public should be able to interact with the data without interfering with the project
+* Student should be able to interact
+* Scientist should be able to address experiments
+* Touch functionality
+* Possibility to extend to web later
+
+**Limitations – None**
+* File format: May choose freely
+* Existing frameworks: May choose freely
+* Programming Language: May choose freely
 
 ---
 
