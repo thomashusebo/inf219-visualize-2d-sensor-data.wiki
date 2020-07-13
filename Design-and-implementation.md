@@ -32,15 +32,27 @@ Will use [bcrypt](https://pypi.org/project/bcrypt/) to hash passwords.
 
 ## Interaction and Visualization
 ### Considerations for Visual Comparison
-In order to identify comparative design I use [Micheal Gleicher's Considerations for Visal Comparison](https://ieeexplore.ieee.org/document/8017615)
+In order to identify comparative design I use [Micheal Gleicher's Considerations for Visal Comparison](https://ieeexplore.ieee.org/document/8017615). The data have resistivity values in two spatial dimensions that vary over time. Each data file received can be seen as an image of the fluid flow rig, where each cell in the grid is a pixel in this image.
 
-1. Identify comparative elements
+1. **Identify comparative elements.**
+    1. Comparing pixels in space. For any given timestamp we wish to compare each pixel to the other pixels in order to contextualize the values.
+    1. Comparing pixels in time. For any given pixel, we want the ability to inspect the temporal variation of said pixel, connect this variation to the evolution of other pixels.
+    1. Comparing images in time. For any two images, we want to be able to address their differences to locate structures.
 
-2. Identify comparative challenges
+2. **Identify comparative challenges.** 
+    1. Comparing pixels in space is trivial. 
+    1. Comparing in time domain leads to a large number of ordered targets to choose from. In an instrument stress test it is expected that one pixel may be measured in 13ms, approximately 1 second to produce one image. This yields 86'400 images a day to choose from, and 86'400 individual measurements per pixel. 
+    1. Comparing all 91 pixels in time domain at once may be too much information to mentally process at once
 
-3. Identify comparative strategy
+3. **Identify comparative strategy.** 
+    1. Scanning serially along time domain will allow the user to address only chunks of the data at one time. Combined 
+with zooming along time domain allows the user to explore the time axis fairly easily. 
+    1. Select a subset of pixels in time domain
 
-4. Identify comparative design
+4. **Identify comparative design.**
+    1. Comparing pixels in space is trivial to achieve with juxtaposition and color.
+    1. For comparing pixels in time I will use superposition in a line chart to compare the evolution of a subset of pixels.
+    1. For comparing images in time, the user will select a baseline image for which other images are compared to. And by using explicit encoding to calculate the differences, display this as a new image.
 
 #### Colors
 ...
