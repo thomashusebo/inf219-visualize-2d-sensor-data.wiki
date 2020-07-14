@@ -10,7 +10,7 @@ Follow links to see GIF's of software in action:
 - [[Monitor Mode: Change colorscale]]
 - [[Explore Mode: Navigate timeline]]
 - [[Explore Mode: Calibration]]
-- [[Explore Mode: Change color palett]]
+- [[Explore Mode: Change color palette]]
 
 See below for screen shots of application:
 
