@@ -3,6 +3,16 @@
 Return to [[Design and implementation]]
 
 ---
+Follow links to see GIF's of software in action:
+- [[Monitor Mode: Add log]]
+- [[Monitor Mode: Change timescale]]
+- [[Monitor Mode: Select Cells]]
+- [[Monitor Mode: Change colorscale]]
+- [[Explore Mode: Navigate timeline]]
+- [[Explore Mode: Calibration]]
+- [[Explore Mode: Change color palett]]
+
+See below for screen shots of application:
 
 ## Setup Application
 ![SetupMenu](https://user-images.githubusercontent.com/45336748/87421283-fa3a0100-c5d6-11ea-9ad8-9fc1325471ae.PNG)
